@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100a13">
+<title>The High Lady & The Shadow Rider</title>
+<style>
+:root{--bg:#100a13;--panel:#1b1220;--gold:#d9bd83;--cream:#f5eadb;--muted:#c5b5c5;--violet:#8e72bb;--red:#a64b4b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.38;background-image:radial-gradient(1px 1px at 15% 22%,#fff 99%,transparent),radial-gradient(1px 1px at 77% 17%,#e4c78d 99%,transparent),radial-gradient(1px 1px at 45% 73%,#fff 99%,transparent),radial-gradient(1px 1px at 88% 81%,#fff 99%,transparent);background-size:170px 170px}
+button{font:inherit;cursor:pointer}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:35px 20px;background:radial-gradient(ellipse at 50% 18%,#40284f,#1d1326 47%,#100a13 78%);position:relative}
+.hero:after{content:"";position:absolute;bottom:0;left:0;right:0;height:90px;background:linear-gradient(transparent,var(--bg))}
+.kicker,.small{font:10px Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+h1{font-weight:400;font-size:clamp(42px,9vw,86px);line-height:.98;margin:22px auto;max-width:900px}h1 em{color:var(--gold);font-weight:400}
+.hero p{max-width:590px;margin:0 auto 28px;color:var(--muted);font-size:18px;line-height:1.7}
+.seal{height:88px;width:88px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;margin:24px auto;font-size:35px;color:var(--gold);box-shadow:0 0 38px #d9bd8322}
+.btn{border:1px solid var(--gold);color:var(--cream);background:linear-gradient(130deg,#39233e,#21121f);padding:14px 21px;text-transform:uppercase;letter-spacing:.12em;font:10px Arial,sans-serif;transition:.2s}.btn:hover{background:var(--gold);color:#160e17;transform:translateY(-2px)}
+section{max-width:1000px;margin:auto;padding:78px 20px}.center{text-align:center}h2{font-size:clamp(32px,6vw,53px);font-weight:400;margin:12px 0 17px}.lead{color:var(--muted);line-height:1.8;max-width:680px;margin:0 auto 35px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}.card{padding:28px 24px;min-height:280px;border:1px solid #9878b866;background:linear-gradient(145deg,#2c1d38,#17101d)}.card.red{border-color:#a95b5266;background:linear-gradient(145deg,#3a1b25,#170e16)}.sigil{font-size:42px;color:var(--gold)}.card h3{font-size:29px;font-weight:400;margin:14px 0 8px}.card p{color:var(--muted);line-height:1.7}.reveal{display:none;margin-top:18px;padding:22px;background:#130e18;border:1px solid #c7a76d66;color:var(--muted);line-height:1.8}.reveal.open{display:block;animation:up .4s ease}@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.story{background:linear-gradient(145deg,#1b1421,#151018);border:1px solid #b99b6b66;padding:clamp(25px,6vw,48px);line-height:1.9;color:var(--muted)}.story p{font-size:17px}.story strong{color:var(--gold);font-weight:400}
+.letter{background:#eee1c9;color:#2b1c22;max-width:730px;margin:auto;padding:clamp(27px,6vw,55px);position:relative;box-shadow:0 20px 55px #0008}.letter:before{content:"";position:absolute;inset:10px;border:1px solid #ad9274;pointer-events:none}.letter p{font-size:17px;line-height:1.9;position:relative}.letter .salute{font-style:italic;color:#835c68}.letter .sign{text-align:right;font-size:24px;font-style:italic;margin-top:25px}
+.dragon{border:1px solid #a75c5266;background:radial-gradient(ellipse at 50% 0%,#48202b,#170e17 70%);padding:32px 20px;text-align:center}.dragonName{font-size:clamp(34px,7vw,55px);color:var(--gold);margin:18px}.certificate{border:1px solid var(--gold);padding:26px;margin:24px auto 0;max-width:600px;background:#1c121c;line-height:1.8}.certificate h3{font-size:30px;font-weight:400;color:var(--gold)}
+footer{text-align:center;border-top:1px solid #ffffff15;padding:48px 20px;color:#b9a8b8;line-height:1.8}
+@media(max-width:650px){.cards{grid-template-columns:1fr}section{padding:60px 17px}.card{min-height:0}}
+@media print{body{background:white;color:#222}.hero,section:not(#decree),footer,.certificate button{display:none!important}#decree{display:block!important;padding:0}.certificate{background:white;color:#222;border:2px solid #99794d}.certificate h3{color:#624b2b}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div>
+  <div class="kicker">A birthday tale written in starlight & fire</div>
+  <div class="seal">✦ ♡ ✦</div>
+  <h1>The High Lady<br><em>& the Shadow Rider</em></h1>
+  <p>Tonight, the stars have made room for you. Beyond the mountains and across the kingdoms, two worlds are waiting to welcome their heroine.</p>
+  <button class="btn" onclick="document.getElementById('destiny').scrollIntoView({behavior:'smooth'})">Begin your story</button>
+ </div>
+</header>
+
+<section id="destiny" class="center">
+ <div class="kicker">The prophecy begins</div>
+ <h2>It was always you.</h2>
+ <p class="lead">The legends speak of a girl with a heart fierce enough to command the night and a spirit bold enough to take to the skies. They searched the kingdoms for her. They didn't know she was already here.</p>
+ <div class="story">
+  <p>On the night the stars burned brightest, a new name appeared in the ancient records. Not a name chosen by a crown, nor written by fate alone — but one earned by a soul that carries both softness and strength.</p>
+  <p><strong>She would be High Lady beneath a thousand stars.</strong> She would stand fearless among dragon riders. And no matter how many worlds opened before her, she would always be the heroine of her own story.</p>
+  <p>This is your world, Baby. Every page belongs to you.</p>
+ </div>
+</section>
+
+<section class="center">
+ <div class="kicker">Two invitations await</div>
+ <h2>Choose your kingdom</h2>
+ <p class="lead">A message has arrived from each world. Open them both — your story is written across the two.</p>
+ <div class="cards">
+  <article class="card">
+   <div class="sigil">☾ ✧</div><div class="small">Velaris • The Night Court</div>
+   <h3>The Court of Dreams</h3>
+   <p>Moonlight spills over the city. The stars themselves seem to pause for your arrival.</p>
+   <button class="btn" onclick="showMessage('rhys')">Read your invitation</button>
+   <div class="reveal" id="rhys"><div class="small">A royal welcome</div><p>Welcome, my High Lady. The Night Court has saved its brightest skies for you. May you never forget that you deserve a throne built not just of power, but of every dream you have ever dared to dream. Tonight, Velaris shines in your honour.</p><p><em>— A message from the High Lord</em></p></div>
+  </article>
+  <article class="card red">
+   <div class="sigil">♨︎ ⚔</div><div class="small">Basgiath • The Riders Quadrant</div>
+   <h3>The Dragon's Keep</h3>
+   <p>The mountains rumble. A shadow passes over the flight field. Your place among the riders is waiting.</p>
+   <button class="btn" onclick="showMessage('xaden')">Read your invitation</button>
+   <div class="reveal" id="xaden"><div class="small">A rider's welcome</div><p>Welcome to the skies, rider. You were never meant to make yourself smaller to fit the world. Trust your instincts, own your strength, and never let anyone decide how high you can fly. The sky is yours to claim.</p><p><em>— A message from the shadows</em></p></div>
+  </article>
+ </div>
+</section>
+
+<section class="center">
+ <div class="kicker">A secret from your favourite person</div>
+ <h2>Beyond every universe</h2>
+ <div class="letter">
+  <div class="salute">To my Baby, my favourite heroine,</div>
+  <p>If I could write you into a fantasy, I'd give you a kingdom beneath a sky full of stars, a dragon that understands your heart, and magic that reminds you every day how extraordinary you are.</p>
+  <p>But I don't need to invent a world to find someone magical. I already found you.</p>
+  <p>I hope this year brings you adventures that take your breath away, pages you never want to end, dreams that come true, and a thousand little reasons to smile. I hope you always feel brave enough to chase everything you want, and loved enough to rest whenever you need.</p>
+  <p>Across every kingdom, every lifetime and every universe, I'd still find my way to you. Happy birthday, my love. You will always be my favourite story.</p>
+  <div class="sign">Forever yours ♡</div>
+ </div>
+</section>
+
+<section class="center">
+ <div class="kicker">The rider registry</div>
+ <h2>Your dragon has chosen you</h2>
+ <p class="lead">A bond is waiting to be revealed. Tap the seal and discover the dragon destined to fly beside you.</p>
+ <div class="dragon">
+  <div style="font-size:55px">🐉</div><div class="small">Basgiath War College • Classified record</div>
+  <div class="dragonName" id="dragonName">The bond is unsealed</div>
+  <p id="dragonDesc" style="color:var(--muted)">Your dragon's name is hidden until you call upon it.</p>
+  <button class="btn" onclick="revealDragon()">Reveal my dragon</button>
+ </div>
+</section>
+
+<section id="decree" class="center">
+ <div class="kicker">A royal decree</div><h2>Your titles, forever</h2>
+ <div class="certificate">
+  <div class="small">By the authority of two kingdoms</div>
+  <h3>Decree of the Chosen Heroine</h3>
+  <p>Let it be known that <strong>Baby</strong> is hereby honoured as</p>
+  <p style="font-size:23px;color:var(--gold)">High Lady of the Night Court<br>& Chosen Rider of the Skies</p>
+  <p>May her courage remain fierce, her heart remain kind, and her skies remain endless.</p>
+  <p id="certDragon">Dragon companion: awaiting the bond</p>
+  <div style="font-style:italic;font-size:22px">Chosen in every universe ♡</div>
+  <button class="btn" onclick="window.print()">Print your royal decree</button>
+ </div>
+</section>
+
+<footer>
+ <div class="seal" style="height:60px;width:60px;font-size:24px">♡</div>
+ <div class="small">The end of this chapter, not the story</div>
+ <p>Two kingdoms. Countless stars. One girl I'd choose every time.</p>
+ <p>Made with all my love, just for you.</p>
+</footer>
+<script>
+function showMessage(id){const el=document.getElementById(id);el.classList.toggle('open');}
+const dragons=[
+ ["AURELITH","A golden-hearted guardian: fierce when needed, gentle by choice."],
+ ["VELRYX","A midnight dragon: clever, loyal and born to command the skies."],
+ ["EMBERWYN","A fire-born companion: bold, brilliant and impossible to forget."],
+ ["NYXARA","A star-winged dragon: rare, graceful and stronger than anyone expects."]
+];
+function revealDragon(){const d=dragons[Math.floor(Math.random()*dragons.length)];document.getElementById('dragonName').textContent=d[0];document.getElementById('dragonDesc').textContent=d[1];document.getElementById('certDragon').textContent='Dragon companion: '+d[0];}
+</script>
+</body></html>
